@@ -1,9 +1,9 @@
 {
-  "version": "1.4.7",
+  "version": "1.4.9",
   "published_at": "2026-12-09",
-  "notes": "Correção da leitura de backups e melhorias de atualização automática.",
-  "download_url": "https://github.com/higorggr/Gestor-Loja-Updates/releases/download/v1.4.7/Instalador_Gestor_Loja_1.4.7.exe",
-  "installer_name": "Instalador_Gestor_Loja_1.4.7.exe",
-  "size_bytes": 30480870,
-  "sha256": "c5d848116ec5d0534a0c54731f5ef535b82ce39b4826ff52516d781570130334"
+  "notes": "Versão de teste para validar o aviso automático e a atualização sob demanda a partir da 1.4.8.",
+  "download_url": "https://github.com/higorggr/Gestor-Loja-Updates/releases/download/v1.4.9/Instalador_Gestor_Loja_1.4.9.exe",
+  "installer_name": "Instalador_Gestor_Loja_1.4.9.exe",
+  "size_bytes": 30481864,
+  "sha256": "987fed4b0bf95b33122116a00fbc24c873992703142ffdc2cb29df3bf1e6eaef"
 }
