@@ -2,7 +2,7 @@
   "version": "1.4.10",
   "published_at": "2026-12-09",
   "notes": "Correção da validação dos certificados HTTPS no download do instalador; bundle CA atualizado incluído no aplicativo.",
-  "download_url": "https://github.com/higorggr/Gestor-Loja-Updates/releases/download/v1.4.10/Instalador_Gestor_Loja_1.4.10.exe",
+  "download_url": "https://raw.githubusercontent.com/higorggr/Gestor-Loja-Updates/main/Instalador_Gestor_Loja_1.4.10.exe",
   "installer_name": "Instalador_Gestor_Loja_1.4.10.exe",
   "size_bytes": 31380094,
   "sha256": "c81c79a9cd3fe85d7d0ef9c8387b6fa0ee69e6bf4c6a053115fec6cdbf253190"
