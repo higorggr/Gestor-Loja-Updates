@@ -1,5 +1,9 @@
 {
-  "version": "1.4.3",
-  "published_at": "2026-12-06",
-  "notes": "Versao 1.4.3: consulta de atualizacoes em segundo plano e descricoes de vendas com nomes dos produtos."
+  "version": "1.4.6",
+  "published_at": "2026-12-09",
+  "notes": "Consolidacao Gestor Multi Play 1.4.6: atualizador automatico, ativacao online e backup seguro.",
+  "download_url": "https://github.com/higorggr/Gestor-Loja-Updates/releases/download/v1.4.6/Instalador_Gestor_Loja_1.4.6.exe",
+  "installer_name": "Instalador_Gestor_Loja_1.4.6.exe",
+  "size_bytes": 30465696,
+  "sha256": "21e88563dcb1b858f217ec4874ce32ff7c31e5e33ade68b3f7bed72e147df6c5"
 }
