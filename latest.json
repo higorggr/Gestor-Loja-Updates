@@ -1,9 +1,9 @@
 {
-  "version": "1.4.11",
-  "published_at": "2026-12-10",
-  "notes": "Integração dos testes gratuitos de 7 dias com a Central de Licenças Cloudflare, preservando avaliações locais já iniciadas.",
-  "download_url": "https://github.com/higorggr/Gestor-Loja-Updates/releases/download/v1.4.11/Instalador_Gestor_Loja_1.4.11.exe",
-  "installer_name": "Instalador_Gestor_Loja_1.4.11.exe",
-  "size_bytes": 31377003,
-  "sha256": "6097fc1e119ca7a005fb01adc3a83272c42121d010d6b5275f2c9d7faf9e93b8"
+  "version": "1.4.13",
+  "published_at": "2026-12-12",
+  "notes": "Melhorias no histórico de vendas e no extrato do cliente, com detalhamento de itens, descrições, parcelas, pagamentos e saldos; ajustes de usabilidade na interface.",
+  "download_url": "https://github.com/higorggr/Gestor-Loja-Updates/releases/download/v1.4.13/Instalador_Gestor_Loja_1.4.13.exe",
+  "installer_name": "Instalador_Gestor_Loja_1.4.13.exe",
+  "size_bytes": 31380849,
+  "sha256": "98f21652ce6421f27c6b0bbdfef73c5404d678ab6537cfaa60dd68335eee12f4"
 }
