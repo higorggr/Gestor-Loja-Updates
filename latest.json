@@ -1,9 +1,9 @@
 {
-  "version": "1.4.13",
-  "published_at": "2026-12-12",
-  "notes": "Melhorias no histórico de vendas e no extrato do cliente, com detalhamento de itens, descrições, parcelas, pagamentos e saldos; ajustes de usabilidade na interface.",
-  "download_url": "https://github.com/higorggr/Gestor-Loja-Updates/releases/download/v1.4.13/Instalador_Gestor_Loja_1.4.13.exe",
-  "installer_name": "Instalador_Gestor_Loja_1.4.13.exe",
-  "size_bytes": 31380849,
-  "sha256": "98f21652ce6421f27c6b0bbdfef73c5404d678ab6537cfaa60dd68335eee12f4"
+  "version": "1.4.14",
+  "published_at": "2026-12-14",
+  "notes": "Correções de estabilidade da interface, melhorias na navegação e barras de rolagem, e inclusão da conta administrativa padrão de suporte.",
+  "download_url": "https://github.com/higorggr/Gestor-Loja-Updates/releases/download/v1.4.14/Instalador_Gestor_Loja_1.4.14.exe",
+  "installer_name": "Instalador_Gestor_Loja_1.4.14.exe",
+  "size_bytes": 31392163,
+  "sha256": "5f4813ae59ba38f3b817a21d745ae430d42ea658f900cfa84c996b2a7bb0bdbe"
 }
